@@ -1,4 +1,4 @@
-# 🐝 Beecrowd - Soluções em C
+# 🐝 Beecrowd - Soluções em C , SQL
 
 Bem-vindo ao meu repositório de resoluções de desafios do [Beecrowd](https://www.beecrowd.com.br/)! 
 
