@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Beecrowd, soluções em C e SQL">
+<clipPath id="c"><rect width="1000" height="260" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1000" height="260" fill="#ffc42e"/>
+<polygon points="700.0,-21.0 737.2,0.5 737.2,43.5 700.0,65.0 662.8,43.5 662.8,0.5" fill="#ffb300"/>
+<polygon points="779.7,-21.0 816.9,0.5 816.9,43.5 779.7,65.0 742.4,43.5 742.4,0.5" fill="#ffd869"/>
+<polygon points="859.3,-21.0 896.6,0.5 896.6,43.5 859.3,65.0 822.1,43.5 822.1,0.5" fill="#f59a00"/>
+<polygon points="939.0,-21.0 976.3,0.5 976.3,43.5 939.0,65.0 901.8,43.5 901.8,0.5" fill="#ffb300"/>
+<polygon points="739.8,48.0 777.1,69.5 777.1,112.5 739.8,134.0 702.6,112.5 702.6,69.5" fill="#ffd869"/>
+<polygon points="819.5,48.0 856.8,69.5 856.8,112.5 819.5,134.0 782.3,112.5 782.3,69.5" fill="#f59a00"/>
+<polygon points="899.2,48.0 936.4,69.5 936.4,112.5 899.2,134.0 861.9,112.5 861.9,69.5" fill="#ffb300"/>
+<polygon points="978.9,48.0 1016.1,69.5 1016.1,112.5 978.9,134.0 941.6,112.5 941.6,69.5" fill="#ffd869"/>
+<polygon points="700.0,117.0 737.2,138.5 737.2,181.5 700.0,203.0 662.8,181.5 662.8,138.5" fill="#f59a00"/>
+<polygon points="779.7,117.0 816.9,138.5 816.9,181.5 779.7,203.0 742.4,181.5 742.4,138.5" fill="#ffb300"/>
+<polygon points="859.3,117.0 896.6,138.5 896.6,181.5 859.3,203.0 822.1,181.5 822.1,138.5" fill="#ffd869"/>
+<polygon points="939.0,117.0 976.3,138.5 976.3,181.5 939.0,203.0 901.8,181.5 901.8,138.5" fill="#f59a00"/>
+<polygon points="739.8,186.0 777.1,207.5 777.1,250.5 739.8,272.0 702.6,250.5 702.6,207.5" fill="#ffb300"/>
+<polygon points="819.5,186.0 856.8,207.5 856.8,250.5 819.5,272.0 782.3,250.5 782.3,207.5" fill="#ffd869"/>
+<polygon points="899.2,186.0 936.4,207.5 936.4,250.5 899.2,272.0 861.9,250.5 861.9,207.5" fill="#ffb300"/>
+<polygon points="978.9,186.0 1016.1,207.5 1016.1,250.5 978.9,272.0 941.6,250.5 941.6,207.5" fill="#f59a00"/>
+<polygon points="660.2,48.0 697.4,69.5 697.4,112.5 660.2,134.0 622.9,112.5 622.9,69.5" fill="#ffb300"/>
+<polygon points="660.2,186.0 697.4,207.5 697.4,250.5 660.2,272.0 622.9,250.5 622.9,207.5" fill="#ffd869"/>
+<g transform="translate(800 128) rotate(-12)">
+<ellipse cx="-14" cy="-46" rx="25" ry="42" fill="#fff" opacity=".92" transform="rotate(-24 -14 -46)"/>
+<ellipse cx="24" cy="-44" rx="22" ry="38" fill="#e9f4fb" opacity=".95" transform="rotate(18 24 -44)"/>
+<clipPath id="b"><ellipse rx="68" ry="43"/></clipPath>
+<path d="M-66 0l-20 6 20 8z" fill="#2a1c05"/>
+<g clip-path="url(#b)"><rect x="-70" y="-45" width="140" height="90" fill="#ffd33d"/><path d="M-46-45h20v90h-20zM-8-45h20v90H-8z" fill="#2a1c05"/><path d="M34-45h40v90H34z" fill="#2a1c05"/><path d="M-70 20Q0 50 70 14V50H-70z" fill="#a85b00" opacity=".3"/></g>
+<circle cx="53" cy="-7" r="7" fill="#fff"/><circle cx="55" cy="-7" r="3.5" fill="#2a1c05"/>
+<path d="M50-32q6-26 24-28M60-26q12-18 28-15" fill="none" stroke="#2a1c05" stroke-width="4" stroke-linecap="round"/>
+</g>
+</g>
+<g font-family="Verdana, 'DejaVu Sans', sans-serif" fill="#2a1c05"><text x="52" y="128" font-size="68" font-weight="bold">Beecrowd</text><text x="55" y="174" font-size="27">Minhas soluções em C e SQL</text></g>
+</svg>

@@ -1,33 +1,34 @@
-# 🐝 Beecrowd - Soluções em C , SQL
+<div align="center">
 
-Bem-vindo ao meu repositório de resoluções de desafios do [Beecrowd](https://www.beecrowd.com.br/)! 
+<img src=".github/banner.svg" alt="Beecrowd: minhas soluções em C e SQL" width="100%">
 
-Este projeto foi criado para documentar minha jornada de aprendizado em lógica de programação e estruturação de algoritmos utilizando a linguagem **C**, e também para uma competição entre colegas de faculdade.
+### 134 / 2423 questões resolvidas (5.5%)
 
-⚠️ **Nota:** Este repositório ainda está em progresso, sendo atualizado constantemente à medida que resolvo novos desafios.
+![Progresso](.github/progress.svg)
 
-## 📊 Progresso no Site
-**134 / 2423 questões resolvidas (5.5%)**
+[**Meu perfil no Beecrowd**](https://judge.beecrowd.com/pt/profile/973581)
 
-![Progress](.github/progress.svg)
+</div>
 
-## 👤 Meu Perfil
+## Sobre
 
-Acompanhe meu progresso, conquistas e estatísticas diretamente na plataforma:
-🔗 **[Meu Perfil(12Mateus)](https://judge.beecrowd.com/pt/profile/973581)**
+Aqui documento minha jornada de aprendizado em lógica de programação e algoritmos. O repositório também faz parte de uma competição entre colegas de faculdade.
 
-## 📂 Estrutura e Organização
+> [!NOTE]
+> Os códigos deste repositório são escritos por mim, sem uso de IA. A IA é usada apenas para estilizar este README e auxiliar com o GitHub.
 
-Os códigos estão divididos em diretórios que representam as categorias oficiais da plataforma. Os arquivos estão nomeados seguindo o padrão `[ID]_[NomeDoProblema].c` para facilitar a identificação visual.
+## Categorias
 
-Abaixo estão as pastas estruturadas de acordo com as listas do Beecrowd:
+| Categoria | O que tem |
+|:--|:--|
+| 🟢 [Iniciante](iniciante) | Problemas básicos para começar a programar |
+| 🟡 [Ad-Hoc](ad-hoc) | Simulação, jogos e desafios lógicos |
+| 🔵 [Strings](strings) | Manipulação de textos e caracteres |
+| 🟣 [Matemática](matematica) | Teoria dos números, geometria e álgebra |
+| 🟤 [Estruturas e Bibliotecas](estruturas) | Pilhas, filas, árvores, mapas e ordenação |
+| 🔴 [Grafos](grafos) | Buscas, caminhos mínimos e árvores geradoras |
+| 🟠 [Paradigmas](paradigmas) | Programação dinâmica, gulosos e divisão e conquista |
+| ⚪ [Geometria Computacional](geometria) | Pontos, linhas, polígonos e intersecções |
+| ⚫ [SQL](sql) | Consultas a bancos de dados |
 
-* 🟢 **Iniciante (`/iniciante`):** Problemas básicos para quem está começando a programar.
-* 🟡 **Ad-Hoc (`/ad-hoc`):** Problemas de simulação, jogos e desafios lógicos variados.
-* 🔵 **Strings (`/strings`):** Desafios envolvendo manipulação de textos, substrings e caracteres.
-* 🟣 **Matemática (`/matematica`):** Problemas com foco em teoria dos números, geometria e álgebra.
-* 🟤 **Estruturas e Bibliotecas (`/estruturas`):** Exercícios que demandam pilhas, filas, árvores, mapas ou ordenação.
-* 🔴 **Grafos (`/grafos`):** Algoritmos de busca (DFS/BFS), caminhos mínimos, árvores geradoras, etc.
-* 🟠 **Paradigmas (`/paradigmas`):** Problemas resolvidos com Programação Dinâmica, Algoritmos Gananciosos e Dividir e Conquistar.
-* ⚪ **Geometria Computacional (`/geometria`):** Desafios de pontos, linhas, polígonos e intersecções no espaço.
-* ⚫ **SQL (`/sql`):** Consultas e manipulação de bancos de dados relacionais.
+Cada arquivo segue o padrão `ID_NomeDoProblema`, como `1000_HelloWorld.c`.
