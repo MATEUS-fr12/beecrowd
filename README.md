@@ -19,16 +19,16 @@ Aqui documento minha jornada de aprendizado em lógica de programação e algori
 
 ## Categorias
 
-| Categoria | O que tem |
-|:--|:--|
-| 🟢 [Iniciante](solucoes/iniciante) | Problemas básicos para começar a programar |
-| 🟡 [Ad-Hoc](solucoes/ad-hoc) | Simulação, jogos e desafios lógicos |
-| 🔵 [Strings](solucoes/strings) | Manipulação de textos e caracteres |
-| 🟤 [Estruturas e Bibliotecas](solucoes/estruturas) | Pilhas, filas, árvores, mapas e ordenação |
-| 🟣 [Matemática](solucoes/matematica) | Teoria dos números, geometria e álgebra |
-| 🟠 [Paradigmas](solucoes/paradigmas) | Programação dinâmica, gulosos e divisão e conquista |
-| 🔴 [Grafos](solucoes/grafos) | Buscas, caminhos mínimos e árvores geradoras |
-| ⚪ [Geometria Computacional](solucoes/geometria) | Pontos, linhas, polígonos e intersecções |
-| ⚫ [SQL](solucoes/sql) | Consultas a bancos de dados |
+| Categoria | Resolvidas | O que tem |
+|:--|:--|:--|
+| 🟢 [Iniciante](solucoes/iniciante) | 125 / 325 | Problemas básicos para começar a programar |
+| 🟡 [Ad-Hoc](solucoes/ad-hoc) | 0 / 859 | Simulação, jogos e desafios lógicos |
+| 🔵 [Strings](solucoes/strings) | 0 / 156 | Manipulação de textos e caracteres |
+| 🟤 [Estruturas e Bibliotecas](solucoes/estruturas) | 0 / 184 | Pilhas, filas, árvores, mapas e ordenação |
+| 🟣 [Matemática](solucoes/matematica) | 0 / 278 | Teoria dos números, geometria e álgebra |
+| 🟠 [Paradigmas](solucoes/paradigmas) | 0 / 221 | Programação dinâmica, gulosos e divisão e conquista |
+| 🔴 [Grafos](solucoes/grafos) | 0 / 283 | Buscas, caminhos mínimos e árvores geradoras |
+| ⚪ [Geometria Computacional](solucoes/geometria) | 0 / 85 | Pontos, linhas, polígonos e intersecções |
+| ⚫ [SQL](solucoes/sql) | 9 / 52 | Consultas a bancos de dados |
 
 Cada arquivo segue o padrão `ID_NomeDoProblema` com a extensão da linguagem usada, como `1000_HelloWorld.c`.
