@@ -2,7 +2,7 @@
 
 <img src=".github/banner.svg" alt="Beecrowd: minhas soluções em C e SQL" width="100%">
 
-### 134 / 2423 questões resolvidas (5.5%)
+### 134 / 2443 questões resolvidas (5.5%)
 
 ![Progresso](.github/progress.svg)
 
@@ -24,10 +24,10 @@ Aqui documento minha jornada de aprendizado em lógica de programação e algori
 | 🟢 [Iniciante](iniciante) | Problemas básicos para começar a programar |
 | 🟡 [Ad-Hoc](ad-hoc) | Simulação, jogos e desafios lógicos |
 | 🔵 [Strings](strings) | Manipulação de textos e caracteres |
-| 🟣 [Matemática](matematica) | Teoria dos números, geometria e álgebra |
 | 🟤 [Estruturas e Bibliotecas](estruturas) | Pilhas, filas, árvores, mapas e ordenação |
-| 🔴 [Grafos](grafos) | Buscas, caminhos mínimos e árvores geradoras |
+| 🟣 [Matemática](matematica) | Teoria dos números, geometria e álgebra |
 | 🟠 [Paradigmas](paradigmas) | Programação dinâmica, gulosos e divisão e conquista |
+| 🔴 [Grafos](grafos) | Buscas, caminhos mínimos e árvores geradoras |
 | ⚪ [Geometria Computacional](geometria) | Pontos, linhas, polígonos e intersecções |
 | ⚫ [SQL](sql) | Consultas a bancos de dados |
 
