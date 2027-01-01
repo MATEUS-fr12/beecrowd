@@ -20,13 +20,18 @@ jobs:
       - name: Contar soluções e atualizar README e barra
         run: |
           # Conta os IDs dos arquivos (1000_Nome.c, 1000_Nome.py...), em qualquer linguagem.
-          feitas=$(git ls-files solucoes | grep -oP '/\K\d+(?=[^/]*$)' | sort -u | wc -l)
+          contar() { git ls-files "$1" | grep -oP '/\K\d+(?=[^/]*$)' | sort -u | wc -l; }
+          feitas=$(contar solucoes)
           total=2443  # problemas no site; mude aqui quando aumentar
           pct=$(awk "BEGIN { printf \"%.1f\", 100 * $feitas / $total }")
           barra=$(awk "BEGIN { printf \"%.0f\", 500 * $feitas / $total }")
 
           sed -i -E "s|[0-9]+ / [0-9]+ questões resolvidas \([0-9.]+%\)|$feitas / $total questões resolvidas ($pct%)|" README.md
-          sed -i -E "s|width=\"[0-9]+\"(.*#22c55e)|width=\"$barra\"\1|; s|[0-9]+ / [0-9]+ \([0-9.]+%\)|$feitas / $total ($pct%)|" .github/progress.svg
+          # Linha de cada categoria na tabela (o total de cada uma fica no README).
+          for pasta in solucoes/*; do
+            sed -i -E "s#(\($pasta\) \| )[0-9]+#\1$(contar "$pasta")#" README.md
+          done
+          sed -i -E "s|width=\"[0-9]+\"(.*#ffc42e)|width=\"$barra\"\1|; s|[0-9]+ / [0-9]+ \([0-9.]+%\)|$feitas / $total ($pct%)|" .github/progress.svg
 
       - name: Salvar se mudou
         run: |
