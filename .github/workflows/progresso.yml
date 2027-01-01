@@ -19,7 +19,8 @@ jobs:
 
       - name: Contar soluções e atualizar README e barra
         run: |
-          feitas=$(find . -iname '*.c' -o -iname '*.sql' | wc -l)
+          # Conta os IDs dos arquivos (1000_Nome.c, 1000_Nome.py...), em qualquer linguagem.
+          feitas=$(git ls-files solucoes | grep -oP '/\K\d+(?=[^/]*$)' | sort -u | wc -l)
           total=2443  # problemas no site; mude aqui quando aumentar
           pct=$(awk "BEGIN { printf \"%.1f\", 100 * $feitas / $total }")
           barra=$(awk "BEGIN { printf \"%.0f\", 500 * $feitas / $total }")

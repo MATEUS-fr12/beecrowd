@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src=".github/banner.svg" alt="Beecrowd: minhas soluções em C e SQL" width="100%">
+<img src=".github/banner.svg" alt="Beecrowd: minhas soluções dos desafios" width="100%">
 
 ### 134 / 2443 questões resolvidas (5.5%)
 
@@ -31,4 +31,4 @@ Aqui documento minha jornada de aprendizado em lógica de programação e algori
 | ⚪ [Geometria Computacional](solucoes/geometria) | Pontos, linhas, polígonos e intersecções |
 | ⚫ [SQL](solucoes/sql) | Consultas a bancos de dados |
 
-Cada arquivo segue o padrão `ID_NomeDoProblema`, como `1000_HelloWorld.c`.
+Cada arquivo segue o padrão `ID_NomeDoProblema` com a extensão da linguagem usada, como `1000_HelloWorld.c`.
