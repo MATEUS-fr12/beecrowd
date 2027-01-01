@@ -21,14 +21,14 @@ Aqui documento minha jornada de aprendizado em lógica de programação e algori
 
 | Categoria | O que tem |
 |:--|:--|
-| 🟢 [Iniciante](iniciante) | Problemas básicos para começar a programar |
-| 🟡 [Ad-Hoc](ad-hoc) | Simulação, jogos e desafios lógicos |
-| 🔵 [Strings](strings) | Manipulação de textos e caracteres |
-| 🟤 [Estruturas e Bibliotecas](estruturas) | Pilhas, filas, árvores, mapas e ordenação |
-| 🟣 [Matemática](matematica) | Teoria dos números, geometria e álgebra |
-| 🟠 [Paradigmas](paradigmas) | Programação dinâmica, gulosos e divisão e conquista |
-| 🔴 [Grafos](grafos) | Buscas, caminhos mínimos e árvores geradoras |
-| ⚪ [Geometria Computacional](geometria) | Pontos, linhas, polígonos e intersecções |
-| ⚫ [SQL](sql) | Consultas a bancos de dados |
+| 🟢 [Iniciante](solucoes/iniciante) | Problemas básicos para começar a programar |
+| 🟡 [Ad-Hoc](solucoes/ad-hoc) | Simulação, jogos e desafios lógicos |
+| 🔵 [Strings](solucoes/strings) | Manipulação de textos e caracteres |
+| 🟤 [Estruturas e Bibliotecas](solucoes/estruturas) | Pilhas, filas, árvores, mapas e ordenação |
+| 🟣 [Matemática](solucoes/matematica) | Teoria dos números, geometria e álgebra |
+| 🟠 [Paradigmas](solucoes/paradigmas) | Programação dinâmica, gulosos e divisão e conquista |
+| 🔴 [Grafos](solucoes/grafos) | Buscas, caminhos mínimos e árvores geradoras |
+| ⚪ [Geometria Computacional](solucoes/geometria) | Pontos, linhas, polígonos e intersecções |
+| ⚫ [SQL](solucoes/sql) | Consultas a bancos de dados |
 
 Cada arquivo segue o padrão `ID_NomeDoProblema`, como `1000_HelloWorld.c`.
