@@ -1,0 +1,37 @@
+name: Atualizar progresso
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency: progresso
+
+jobs:
+  progresso:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Contar soluções e atualizar README e barra
+        run: |
+          feitas=$(find . -iname '*.c' -o -iname '*.sql' | wc -l)
+          # O total do site é lido do próprio README: se mudar, edite só lá.
+          total=$(grep -oP '\d+ / \K\d+(?= questões)' README.md)
+          pct=$(awk "BEGIN { printf \"%.1f\", 100 * $feitas / $total }")
+          barra=$(awk "BEGIN { printf \"%.0f\", 500 * $feitas / $total }")
+
+          sed -i -E "s|[0-9]+ / [0-9]+ questões resolvidas \([0-9.]+%\)|$feitas / $total questões resolvidas ($pct%)|" README.md
+          sed -i -E "s|width=\"[0-9]+\"(.*#22c55e)|width=\"$barra\"\1|; s|[0-9]+ / [0-9]+ \([0-9.]+%\)|$feitas / $total ($pct%)|" .github/progress.svg
+
+      - name: Salvar se mudou
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Atualiza progresso"
+          git push
